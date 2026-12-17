@@ -1,0 +1,12 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["H2C4R2VE3A.com.sampleUI.newcp"],
+        "components": [
+          { "/": "/NewCRMLogin/*", "?": { "code": "?*" } }
+        ]
+      }
+    ]
+  }
+}
